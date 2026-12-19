@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>(function(d){var h=d.documentElement;h.classList.remove('no-js');try{if(sessionStorage.getItem('bs-intro'))h.classList.add('intro-seen');if(sessionStorage.getItem('bs-wipe')){h.classList.add('wiping');sessionStorage.removeItem('bs-wipe');}}catch(e){}})(document)</script>
+<title>BlenStudio — Blender add-ons for animation, rigging, AI tools &amp; game pipelines</title>
+<meta name="description" content="BlenStudio makes focused, well-tested Blender add-ons for animators, riggers and game developers: AnimToolsetPro, PhotoTexPro, MoCraft and more.">
+<link rel="canonical" href="https://blenstudio.github.io/">
+<meta name="theme-color" content="#17181c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BlenStudio">
+<meta property="og:title" content="BlenStudio — Blender add-ons">
+<meta property="og:description" content="Blender add-ons for animation, rigging, AI tools and game pipelines.">
+<meta property="og:url" content="https://blenstudio.github.io/">
+<meta property="og:image" content="https://blenstudio.github.io/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BlenStudio — Blender add-ons">
+<meta name="twitter:description" content="Blender add-ons for animation, rigging, AI tools and game pipelines.">
+<meta name="twitter:image" content="https://blenstudio.github.io/assets/img/og-default.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://blenstudio.github.io/#org",
+   "name": "BlenStudio",
+   "url": "https://blenstudio.github.io/",
+   "logo": "https://blenstudio.github.io/assets/img/icon-512.png",
+   "description": "BlenStudio makes focused, well-tested Blender add-ons for animators, riggers and game developers: AnimToolsetPro, PhotoTexPro, MoCraft and more.",
+   "founder": {
+    "@type": "Person",
+    "name": "Sudesh Fadkale"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://blenstudio.github.io/#site",
+   "url": "https://blenstudio.github.io/",
+   "name": "BlenStudio",
+   "publisher": {
+    "@id": "https://blenstudio.github.io/#org"
+   }
+  },
+  {
+   "@type": "ItemList",
+   "name": "BlenStudio products",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "AnimToolsetPro",
+     "url": "https://blenstudio.github.io/products/animtoolsetpro.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "PushToNLA",
+     "url": "https://blenstudio.github.io/products/pushtonla.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AnimationToolkitLite",
+     "url": "https://blenstudio.github.io/products/animationtoolkitlite.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "AnimFuse",
+     "url": "https://blenstudio.github.io/products/animfuse.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "ClipDoctor",
+     "url": "https://blenstudio.github.io/products/clipdoctor.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Sprite Sheet Retargeter",
+     "url": "https://blenstudio.github.io/products/spritesheetretargeter.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "RiggingToolkitLite",
+     "url": "https://blenstudio.github.io/products/riggingtoolkitlite.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "VertexGroupBatchRenamer",
+     "url": "https://blenstudio.github.io/products/vertexgroupbatchrenamer.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "PhotoTexPro",
+     "url": "https://blenstudio.github.io/products/phototexpro.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "MoCraft",
+     "url": "https://blenstudio.github.io/products/mocraft.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "PoseMatch",
+     "url": "https://blenstudio.github.io/products/posematch.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "OpenPose Toolkit",
+     "url": "https://blenstudio.github.io/products/openposetoolkit.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "SmartBatchExporterPro",
+     "url": "https://blenstudio.github.io/products/smartbatchexporterpro.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "name": "OneClickRenderManager",
+     "url": "https://blenstudio.github.io/products/oneclickrendermanager.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "name": "AssetThumbnailGenerator",
+     "url": "https://blenstudio.github.io/products/assetthumbnailgenerator.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "name": "CameraBookmarkSystem",
+     "url": "https://blenstudio.github.io/products/camerabookmarksystem.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "name": "PivotOriginToolbox",
+     "url": "https://blenstudio.github.io/products/pivotorigintoolbox.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "name": "ActionTimelineEvents",
+     "url": "https://blenstudio.github.io/products/actiontimelineevents.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "name": "CollectionOrganizerPro",
+     "url": "https://blenstudio.github.io/products/collectionorganizerpro.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "name": "MaterialCleaner",
+     "url": "https://blenstudio.github.io/products/materialcleaner.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "name": "SceneOptimizer",
+     "url": "https://blenstudio.github.io/products/sceneoptimizer.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "name": "TextureRelinker",
+     "url": "https://blenstudio.github.io/products/texturerelinker.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "name": "LevelForge",
+     "url": "https://blenstudio.github.io/products/levelforge.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 24,
+     "name": "MeshBeastPro",
+     "url": "https://blenstudio.github.io/products/meshbeastpro.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 25,
+     "name": "FBX Name Stripper",
+     "url": "https://blenstudio.github.io/free-utilities.html#fbxnamestripper"
+    },
+    {
+     "@type": "ListItem",
+     "position": 26,
+     "name": "Colliders Switch",
+     "url": "https://blenstudio.github.io/free-utilities.html#colliderswitch"
+    },
+    {
+     "@type": "ListItem",
+     "position": 27,
+     "name": "Auto Decimate",
+     "url": "https://blenstudio.github.io/free-utilities.html#autodecimate"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="page-home">
+<div class="wipe" aria-hidden="true"></div>
+<div class="loader" aria-hidden="true">
+  <div class="loader-row"><span>BlenStudio</span><span>Blender add-ons</span><span><svg class="loader-ring" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6"/></svg>Setting keys</span></div>
+  <div class="loader-card"></div>
+</div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="BlenStudio home">
+      <svg width="26" height="26" viewBox="0 0 120 120" aria-hidden="true">
+        <line x1="12" y1="60" x2="46" y2="60" stroke="#4FA8FF" stroke-width="8" stroke-linecap="round"/>
+        <line x1="74" y1="60" x2="108" y2="60" stroke="#FF5757" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="12" cy="60" r="10" fill="#4FA8FF"/><circle cx="108" cy="60" r="10" fill="#FF5757"/>
+        <rect x="34" y="34" width="52" height="52" rx="5" transform="rotate(45 60 60)" fill="#F5792A"/>
+      </svg>
+      <span class="word"><b>blen</b><span>studio</span></span>
+    </a>
+    <span class="nav-desc">Animation · Rigging · AI · Pipelines</span>
+    <div class="nav-end">
+      <button class="nav-toggle" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="index.html#products">Products</a>
+        <a href="free-utilities.html">Free tools</a>
+        <a href="about.html">Studio</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="products/animtoolsetpro.html"><span class="dia" aria-hidden="true"></span>AnimToolsetPro</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hx" data-hero aria-labelledby="hx-title">
+    <canvas class="hx-canvas" data-graph data-interactive data-under-header data-cursor="Set a key" data-keys='[[0.03, 0.7], [0.17, 0.4], [0.33, 0.63], [0.5, 0.32], [0.67, 0.66], [0.83, 0.38], [0.97, 0.6]]' aria-hidden="true"></canvas>
+    <div class="hx-info"><div class="container">
+      <span>27 Blender add-ons<br>Blender 4.1 – 5.x</span>
+      <span class="star" aria-hidden="true">◆</span>
+      <span>GPL · yours to keep<br>Handbook + demo in every kit</span>
+    </div></div>
+    <h1 class="hx-title" id="hx-title"><span class="ln">Animate.</span><span class="ln">Rig.</span><span class="ln k">Ship.</span><span class="hx-hint" aria-hidden="true"><span class="hint-fine">(Click to set a key · drag one to bend the curve)</span><span class="hint-touch">(Tap to set a key)</span></span></h1>
+    <div class="hx-bottom"><div class="container">
+      <p class="hx-statement">Focused Blender add-ons for animators, riggers and game developers.<small>Scroll to explore ↓</small></p>
+      <div class="hx-ctas">
+        <a class="btn btn-ghost" href="#products">All 27 tools</a>
+        <a class="btn btn-primary" href="products/animtoolsetpro.html" data-cursor="View">AnimToolsetPro 2.5 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="sheet paper intro" id="studio" aria-labelledby="intro-title">
+    <div class="container intro-grid">
+      <div>
+        <h2 class="visually-hidden" id="intro-title">About BlenStudio</h2>
+        <p class="intro-text reveal">Hi — this is <em>BlenStudio</em>, a one-person studio building Blender add-ons. Every tool here started as a problem in a real project: a walk that slid, an NLA stack built by hand, a level blocked out the slow way.</p>
+        <ol class="intro-facts reveal">
+          <li><b>01</b><span>One job per add-on, done thoroughly.</span></li>
+          <li><b>02</b><span>Automated checks on every supported Blender before each release.</span></li>
+          <li><b>03</b><span>A PDF handbook and a demo .blend in every full kit.</span></li>
+        </ol>
+        <a class="btn btn-ghost intro-link" href="about.html" data-cursor="Read">About the studio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="reveal"><div class="sticker" aria-hidden="true">
+        <div class="sticker-top"><span class="dia"></span><span>Blender add-ons</span></div>
+        <div class="sticker-word" data-scramble="Animation|Rigging|AI tools|Pipeline|Scene|Free tools">Animation</div>
+        <div class="sticker-bot"><span>27 tools</span><span>6 shelves</span></div>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="sheet dark sel-wrap" id="selected" aria-labelledby="sel-title">
+    <div class="container sel-head"><h2 id="sel-title">Selected tools</h2><span>04 · drag to browse</span></div>
+  <article class="sel" style="--accent:#f5792a" aria-labelledby="sel-animtoolsetpro">
+    <div class="strip" tabindex="0" role="region" aria-label="AnimToolsetPro gallery, scrolls sideways" data-cursor="Drag">
+      <div class="strip-track">
+        <figure class="si"><video data-autoplay muted loop playsinline preload="none" poster="assets/img/products/animtoolsetpro/hero-1280.webp" width="1280" height="720" aria-label="AnimToolsetPro product film"><source src="assets/img/products/animtoolsetpro/hero.webm" type="video/webm"><source src="assets/img/products/animtoolsetpro/hero.mp4" type="video/mp4"></video></figure>
+        <figure class="si"><img src="assets/img/products/animtoolsetpro/feat-01-1280.webp" srcset="assets/img/products/animtoolsetpro/feat-01-640.webp 640w, assets/img/products/animtoolsetpro/feat-01-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1920" height="1080" alt="AnimToolsetPro poster: Loop &amp; Follow-Through" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/animtoolsetpro/feat-02-1280.webp" srcset="assets/img/products/animtoolsetpro/feat-02-640.webp 640w, assets/img/products/animtoolsetpro/feat-02-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1920" height="1080" alt="AnimToolsetPro poster: One-Click Polish" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/animtoolsetpro/feat-03-1280.webp" srcset="assets/img/products/animtoolsetpro/feat-03-640.webp 640w, assets/img/products/animtoolsetpro/feat-03-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1920" height="1080" alt="AnimToolsetPro poster: Cleanup" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/animtoolsetpro/feat-04-1280.webp" srcset="assets/img/products/animtoolsetpro/feat-04-640.webp 640w, assets/img/products/animtoolsetpro/feat-04-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1920" height="1080" alt="AnimToolsetPro poster: Smart Reduce" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/animtoolsetpro/feat-05-1280.webp" srcset="assets/img/products/animtoolsetpro/feat-05-640.webp 640w, assets/img/products/animtoolsetpro/feat-05-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1920" height="1080" alt="AnimToolsetPro poster: Keying &amp; Transfer" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/animtoolsetpro/feat-06-1280.webp" srcset="assets/img/products/animtoolsetpro/feat-06-640.webp 640w, assets/img/products/animtoolsetpro/feat-06-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1920" height="1080" alt="AnimToolsetPro poster: Mirror Pose" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/animtoolsetpro/feat-07-1280.webp" srcset="assets/img/products/animtoolsetpro/feat-07-640.webp 640w, assets/img/products/animtoolsetpro/feat-07-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1920" height="1080" alt="AnimToolsetPro poster: Foot Lock" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/animtoolsetpro/feat-08-1280.webp" srcset="assets/img/products/animtoolsetpro/feat-08-640.webp 640w, assets/img/products/animtoolsetpro/feat-08-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1920" height="1080" alt="AnimToolsetPro poster: Overlays &amp; Preview" draggable="false" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+    <div class="container">
+      <div class="sel-meta">
+        <span class="no">01</span>
+        <h3 class="nm" id="sel-animtoolsetpro">AnimToolset<span>Pro</span><em>Animation</em></h3>
+        <p class="tg">Loop. Polish. Animate faster.</p>
+        <p class="sp">v2.5.0<br>Blender 4.2 – 5.x</p>
+        <span class="badge shipping">Shipping</span>
+        <a class="go-link" href="products/animtoolsetpro.html" data-cursor="View">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </article>
+  <article class="sel" style="--accent:#21c9ca" aria-labelledby="sel-phototexpro">
+    <div class="strip" tabindex="0" role="region" aria-label="PhotoTexPro gallery, scrolls sideways" data-cursor="Drag">
+      <div class="strip-track">
+        <figure class="si"><img src="assets/img/products/phototexpro/hero-1280.webp" srcset="assets/img/products/phototexpro/hero-640.webp 640w, assets/img/products/phototexpro/hero-1280.webp 1280w, assets/img/products/phototexpro/hero-1920.webp 1920w" sizes="(max-width:760px) 100vw, 62vw" width="1920" height="1080" alt="PhotoTexPro cover: Your photos, painted onto your UVs." draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/phototexpro/show-01-1280.webp" srcset="assets/img/products/phototexpro/show-01-640.webp 640w, assets/img/products/phototexpro/show-01-1280.webp 1280w, assets/img/products/phototexpro/show-01-1920.webp 1920w" sizes="(max-width:760px) 100vw, 62vw" width="1920" height="1080" alt="Real output: four photos in, a textured crate out." draggable="false" loading="lazy" decoding="async"><figcaption>Real output: four photos in, a textured crate out.</figcaption></figure>
+        <figure class="si"><img src="assets/img/products/phototexpro/show-02-640.webp" srcset="assets/img/products/phototexpro/show-02-640.webp 640w" sizes="(max-width:760px) 100vw, 62vw" width="900" height="900" alt="FRAGILE stays sharp: Make Texture → Upscale → Fix Text." draggable="false" loading="lazy" decoding="async"><figcaption>FRAGILE stays sharp: Make Texture → Upscale → Fix Text.</figcaption></figure>
+        <figure class="si"><img src="assets/img/products/phototexpro/show-03-640.webp" srcset="assets/img/products/phototexpro/show-03-640.webp 640w" sizes="(max-width:760px) 100vw, 62vw" width="900" height="900" alt="Every side from its own photo, with no seams at the corners." draggable="false" loading="lazy" decoding="async"><figcaption>Every side from its own photo, with no seams at the corners.</figcaption></figure>
+        <figure class="si"><img src="assets/img/products/phototexpro/show-04-640.webp" srcset="assets/img/products/phototexpro/show-04-640.webp 640w" sizes="(max-width:760px) 100vw, 62vw" width="900" height="900" alt="One photo, Single Image mode: a drinks can in seconds." draggable="false" loading="lazy" decoding="async"><figcaption>One photo, Single Image mode: a drinks can in seconds.</figcaption></figure>
+        <figure class="si"><img src="assets/img/products/phototexpro/show-05-1280.webp" srcset="assets/img/products/phototexpro/show-05-640.webp 640w, assets/img/products/phototexpro/show-05-1280.webp 1280w, assets/img/products/phototexpro/show-05-1920.webp 1920w" sizes="(max-width:760px) 100vw, 62vw" width="2048" height="2048" alt="Painted onto the UVs you already have." draggable="false" loading="lazy" decoding="async"><figcaption>Painted onto the UVs you already have.</figcaption></figure>
+        <figure class="si"><img src="assets/img/products/phototexpro/feat-01-1280.webp" srcset="assets/img/products/phototexpro/feat-01-640.webp 640w, assets/img/products/phototexpro/feat-01-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1600" height="900" alt="PhotoTexPro feature card: One to four photos in" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/phototexpro/feat-02-1280.webp" srcset="assets/img/products/phototexpro/feat-02-640.webp 640w, assets/img/products/phototexpro/feat-02-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1600" height="900" alt="PhotoTexPro feature card: Painted on your uvs" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/phototexpro/feat-03-1280.webp" srcset="assets/img/products/phototexpro/feat-03-640.webp 640w, assets/img/products/phototexpro/feat-03-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1600" height="900" alt="PhotoTexPro feature card: Hidden spots filled" draggable="false" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+    <div class="container">
+      <div class="sel-meta">
+        <span class="no">02</span>
+        <h3 class="nm" id="sel-phototexpro">PhotoTex<span>Pro</span><em>Texturing · AI</em></h3>
+        <p class="tg">Your photos, painted onto your UVs.</p>
+        <p class="sp">v1.0.0<br>Blender 4.2 – 5.1</p>
+        <span class="badge new">New</span>
+        <a class="go-link" href="products/phototexpro.html" data-cursor="View">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </article>
+  <article class="sel" style="--accent:#fd8c7e" aria-labelledby="sel-animfuse">
+    <div class="strip" tabindex="0" role="region" aria-label="AnimFuse gallery, scrolls sideways" data-cursor="Drag">
+      <div class="strip-track">
+        <figure class="si"><img src="assets/img/products/animfuse/hero-1280.webp" srcset="assets/img/products/animfuse/hero-640.webp 640w, assets/img/products/animfuse/hero-1280.webp 1280w, assets/img/products/animfuse/hero-1920.webp 1920w" sizes="(max-width:760px) 100vw, 62vw" width="1920" height="1080" alt="AnimFuse — Your motion library, inside Blender. Chain it into new animations." draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/animfuse/feat-01-1280.webp" srcset="assets/img/products/animfuse/feat-01-640.webp 640w, assets/img/products/animfuse/feat-01-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1600" height="900" alt="AnimFuse feature card: Searchable clip library" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/animfuse/feat-02-1280.webp" srcset="assets/img/products/animfuse/feat-02-640.webp 640w, assets/img/products/animfuse/feat-02-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1600" height="900" alt="AnimFuse feature card: One-click apply" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/animfuse/feat-03-1280.webp" srcset="assets/img/products/animfuse/feat-03-640.webp 640w, assets/img/products/animfuse/feat-03-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1600" height="900" alt="AnimFuse feature card: Fuse Sequencer" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/animfuse/feat-04-1280.webp" srcset="assets/img/products/animfuse/feat-04-640.webp 640w, assets/img/products/animfuse/feat-04-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1600" height="900" alt="AnimFuse feature card: Body-part layering" draggable="false" loading="lazy" decoding="async"></figure>
+        <div class="si txt req"><span class="n">You install yourself</span><ul><li>AnimFuse never ships or redistributes Mixamo files. You download Mixamo clips with your own Adobe account; AnimFuse indexes and converts them locally.</li><li>The CMU library download needs Blender's Allow Online Access; everything else works offline.</li></ul></div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="sel-meta">
+        <span class="no">03</span>
+        <h3 class="nm" id="sel-animfuse">Anim<span>Fuse</span><em>Animation</em></h3>
+        <p class="tg">Your motion library, inside Blender. Chain it into new animations.</p>
+        <p class="sp">v0.1.0<br>Blender 4.5 – 5.1</p>
+        <span class="badge soon">Coming soon</span>
+        <a class="go-link" href="products/animfuse.html" data-cursor="View">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </article>
+  <article class="sel" style="--accent:#1dcf98" aria-labelledby="sel-mocraft">
+    <div class="strip" tabindex="0" role="region" aria-label="MoCraft gallery, scrolls sideways" data-cursor="Drag">
+      <div class="strip-track">
+        <figure class="si"><img src="assets/img/products/mocraft/hero-1280.webp" srcset="assets/img/products/mocraft/hero-640.webp 640w, assets/img/products/mocraft/hero-1280.webp 1280w, assets/img/products/mocraft/hero-1920.webp 1920w" sizes="(max-width:760px) 100vw, 62vw" width="1920" height="1080" alt="MoCraft — AI motion and clip polish for Mixamo and Rigify characters." draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/mocraft/feat-01-1280.webp" srcset="assets/img/products/mocraft/feat-01-640.webp 640w, assets/img/products/mocraft/feat-01-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1600" height="900" alt="MoCraft feature card: AI motion on your own GPU" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/mocraft/feat-02-1280.webp" srcset="assets/img/products/mocraft/feat-02-640.webp 640w, assets/img/products/mocraft/feat-02-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1600" height="900" alt="MoCraft feature card: Polish without the graph editor" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/mocraft/feat-03-1280.webp" srcset="assets/img/products/mocraft/feat-03-640.webp 640w, assets/img/products/mocraft/feat-03-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1600" height="900" alt="MoCraft feature card: Key poses for hand animation" draggable="false" loading="lazy" decoding="async"></figure>
+        <figure class="si"><img src="assets/img/products/mocraft/feat-04-1280.webp" srcset="assets/img/products/mocraft/feat-04-640.webp 640w, assets/img/products/mocraft/feat-04-1280.webp 1280w" sizes="(max-width:760px) 100vw, 62vw" width="1600" height="900" alt="MoCraft feature card: Any Mixamo or Rigify rig" draggable="false" loading="lazy" decoding="async"></figure>
+        <div class="si txt req"><span class="n">You install yourself</span><ul><li><b>Mixamo Rig</b> extension (free, by Artell) for Build Control Rig, AI Motion, Rig UI and Mixamo Retarget. Install it yourself from Blender's Get Extensions; MoCraft never bundles it.</li><li><b>Kimodo</b> for AI Motion only: installed by you on your own Linux GPU machine (about 12 GB free VRAM), reached over SSH, under Kimodo's own licence. Not bundled, not downloaded by MoCraft.</li><li>An OpenSSH client (built into Windows 10/11, macOS and Linux).</li></ul></div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="sel-meta">
+        <span class="no">04</span>
+        <h3 class="nm" id="sel-mocraft">Mo<span>Craft</span><em>Animation · AI</em></h3>
+        <p class="tg">AI motion and clip polish for Mixamo and Rigify characters.</p>
+        <p class="sp">v1.0.0<br>Blender 4.5 – 5.x</p>
+        <span class="badge new">New</span>
+        <a class="go-link" href="products/mocraft.html" data-cursor="View">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </article>
+  </section>
+
+  <section class="sheet dark stmt" aria-label="What we stand for">
+    <div class="stmt-pin">
+      <p><span class="w">One</span> <span class="w">job</span> <span class="w">per</span> <span class="w">add-on</span> <span class="w">—</span> <span class="w">done</span> <span class="w k">thoroughly,</span> <span class="w">documented,</span> <span class="w">and</span> <span class="w k">tested</span> <span class="w">before</span> <span class="w">every</span> <span class="w">release.</span></p>
+      <div class="stmt-cap" aria-hidden="true">BlenStudio · how every tool is made</div>
+    </div>
+  </section>
+
+  <section class="sheet paper list-wrap" id="products" aria-labelledby="list-title">
+    <div class="container">
+      <div class="list-head"><h2 id="list-title">The full catalog</h2><span>27 tools · 6 shelves</span></div>
+      <div class="filters" role="group" aria-label="Filter by job">
+        <button type="button" data-filter="all" aria-pressed="true">All<span>27</span></button><button type="button" data-filter="animation" aria-pressed="false">Animation<span>6</span></button><button type="button" data-filter="rigging" aria-pressed="false">Rigging<span>2</span></button><button type="button" data-filter="ai" aria-pressed="false">AI tools<span>4</span></button><button type="button" data-filter="pipeline" aria-pressed="false">Pipeline &amp; export<span>6</span></button><button type="button" data-filter="scene" aria-pressed="false">Scene &amp; materials<span>6</span></button><button type="button" data-filter="free" aria-pressed="false">Free utilities<span>3</span></button>
+      </div>
+      <div class="lgroup" id="cat-animation" data-group="animation">
+        <div class="lgroup-head"><h3>Animation</h3><span>6 tools</span><p>Looping, polish, NLA, clip QA and sprite motion.</p></div>
+        <a class="row" href="products/animtoolsetpro.html" data-img="assets/img/products/animtoolsetpro/hero-640.webp" data-cursor="View" style="--accent:#f5792a"><span class="no">01</span><span class="th"><img src="assets/img/products/animtoolsetpro/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Anim<wbr>Toolset<wbr>Pro<em>Animation</em></span><span class="tg">Loop. Polish. Animate faster.</span><span class="v">v2.5.0</span><span class="bl">Blender 4.2–5.x</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/pushtonla.html" data-img="assets/img/products/pushtonla/hero-640.webp" data-cursor="View" style="--accent:#febd5c"><span class="no">02</span><span class="th"><img src="assets/img/products/pushtonla/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Push<wbr>To<wbr>NLA<em>Animation</em></span><span class="tg">Every action on its own NLA track. One click.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/animationtoolkitlite.html" data-img="assets/img/products/animationtoolkitlite/hero-640.webp" data-cursor="View" style="--accent:#d0af07"><span class="no">03</span><span class="th"><img src="assets/img/products/animationtoolkitlite/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Animation<wbr>Toolkit<wbr>Lite<em>Animation</em></span><span class="tg">Ten one-click fixes for animation busywork.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/animfuse.html" data-img="assets/img/products/animfuse/hero-640.webp" data-cursor="View" style="--accent:#fd8c7e"><span class="no">04</span><span class="th"><img src="assets/img/products/animfuse/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Anim<wbr>Fuse<em>Animation</em></span><span class="tg">Browse, apply and fuse animation clips inside Blender.</span><span class="v">v0.1.0</span><span class="bl">Blender 4.5 LTS</span><span class="st soon">Coming soon</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/clipdoctor.html" data-img="assets/img/products/clipdoctor/hero-640.webp" data-cursor="View" style="--accent:#ffb2bd"><span class="no">05</span><span class="th"><img src="assets/img/products/clipdoctor/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Clip<wbr>Doctor<em>Animation QA</em></span><span class="tg">Find and fix what's wrong with a clip — before the engine does.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.2+</span><span class="st new">New</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/spritesheetretargeter.html" data-img="assets/img/products/spritesheetretargeter/hero-640.webp" data-cursor="View" style="--accent:#fe7fc0"><span class="no">06</span><span class="th"><img src="assets/img/products/spritesheetretargeter/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Sprite Sheet Retargeter<em>Animation · 2D</em></span><span class="tg">Steal the motion from a sprite sheet. Re-skin it with your character.</span><span class="v">v0.4.0</span><span class="bl">Blender 4.2+</span><span class="st new">New</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      </div>
+      <div class="lgroup" id="cat-rigging" data-group="rigging">
+        <div class="lgroup-head"><h3>Rigging</h3><span>2 tools</span><p>Validate, rename, mirror and bake rigs.</p></div>
+        <a class="row" href="products/riggingtoolkitlite.html" data-img="assets/img/products/riggingtoolkitlite/hero-640.webp" data-cursor="View" style="--accent:#bc9cfe"><span class="no">07</span><span class="th"><img src="assets/img/products/riggingtoolkitlite/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Rigging<wbr>Toolkit<wbr>Lite<em>Rigging</em></span><span class="tg">Twelve one-click fixes for rigging busywork.</span><span class="v">v1.1.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/vertexgroupbatchrenamer.html" data-img="assets/img/products/vertexgroupbatchrenamer/hero-640.webp" data-cursor="View" style="--accent:#f4acff"><span class="no">08</span><span class="th"><img src="assets/img/products/vertexgroupbatchrenamer/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Vertex<wbr>Group<wbr>Batch<wbr>Renamer<em>Rigging</em></span><span class="tg">Fix every vertex group name at once.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      </div>
+      <div class="lgroup" id="cat-ai" data-group="ai">
+        <div class="lgroup-head"><h3>AI tools</h3><span>4 tools</span><p>Photos to textures, motion from prompts, poses from images. You run the models.</p></div>
+        <a class="row" href="products/phototexpro.html" data-img="assets/img/products/phototexpro/hero-640.webp" data-cursor="View" style="--accent:#21c9ca"><span class="no">09</span><span class="th"><img src="assets/img/products/phototexpro/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Photo<wbr>Tex<wbr>Pro<em>Texturing · AI</em></span><span class="tg">Your photos, painted onto your UVs.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.2–5.1</span><span class="st new">New</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/mocraft.html" data-img="assets/img/products/mocraft/hero-640.webp" data-cursor="View" style="--accent:#1dcf98"><span class="no">10</span><span class="th"><img src="assets/img/products/mocraft/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Mo<wbr>Craft<em>Animation · AI</em></span><span class="tg">AI motion and clip polish for Mixamo and Rigify characters.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.5–5.x</span><span class="st new">New</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/posematch.html" data-img="assets/img/products/posematch/hero-640.webp" data-cursor="View" style="--accent:#03e3fe"><span class="no">11</span><span class="th"><img src="assets/img/products/posematch/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Pose<wbr>Match<em>Posing · AI</em></span><span class="tg">Pose any humanoid rig from one reference image.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.2+</span><span class="st new">New</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/openposetoolkit.html" data-img="assets/img/products/openposetoolkit/hero-640.webp" data-cursor="View" style="--accent:#17eace"><span class="no">12</span><span class="th"><img src="assets/img/products/openposetoolkit/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Open<wbr>Pose Toolkit<em>Pose data · AI</em></span><span class="tg">Your rig in, ControlNet skeletons out.</span><span class="v">v0.1.0</span><span class="bl">Blender 4.2+</span><span class="st new">New</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      </div>
+      <div class="lgroup" id="cat-pipeline" data-group="pipeline">
+        <div class="lgroup-head"><h3>Pipeline &amp; export</h3><span>6 tools</span><p>Batch export, renders, thumbnails, cameras, origins and game events.</p></div>
+        <a class="row" href="products/smartbatchexporterpro.html" data-img="assets/img/products/smartbatchexporterpro/hero-640.webp" data-cursor="View" style="--accent:#90d4fe"><span class="no">13</span><span class="th"><img src="assets/img/products/smartbatchexporterpro/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Smart<wbr>Batch<wbr>Exporter<wbr>Pro<em>Export</em></span><span class="tg">Hundreds of assets. Six formats. One click.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/oneclickrendermanager.html" data-img="assets/img/products/oneclickrendermanager/hero-640.webp" data-cursor="View" style="--accent:#6db7fc"><span class="no">14</span><span class="th"><img src="assets/img/products/oneclickrendermanager/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>One<wbr>Click<wbr>Render<wbr>Manager<em>Render</em></span><span class="tg">Presets, resolutions, cameras - one click.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/assetthumbnailgenerator.html" data-img="assets/img/products/assetthumbnailgenerator/hero-640.webp" data-cursor="View" style="--accent:#aeccfc"><span class="no">15</span><span class="th"><img src="assets/img/products/assetthumbnailgenerator/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Asset<wbr>Thumbnail<wbr>Generator<em>Assets</em></span><span class="tg">Perfect asset previews, automatically.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/camerabookmarksystem.html" data-img="assets/img/products/camerabookmarksystem/hero-640.webp" data-cursor="View" style="--accent:#96acfe"><span class="no">16</span><span class="th"><img src="assets/img/products/camerabookmarksystem/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Camera<wbr>Bookmark<wbr>System<em>Cameras</em></span><span class="tg">Save the shot. Jump back anytime.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/pivotorigintoolbox.html" data-img="assets/img/products/pivotorigintoolbox/hero-640.webp" data-cursor="View" style="--accent:#c3c4fe"><span class="no">17</span><span class="th"><img src="assets/img/products/pivotorigintoolbox/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Pivot<wbr>Origin<wbr>Toolbox<em>Object</em></span><span class="tg">Every origin exactly where you need it.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/actiontimelineevents.html" data-img="assets/img/products/actiontimelineevents/hero-640.webp" data-cursor="View" style="--accent:#04c4f0"><span class="no">18</span><span class="th"><img src="assets/img/products/actiontimelineevents/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Action<wbr>Timeline<wbr>Events<em>Game dev</em></span><span class="tg">Key gameplay events on the timeline. Ship them with the clip.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.2+</span><span class="st new">New</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      </div>
+      <div class="lgroup" id="cat-scene" data-group="scene">
+        <div class="lgroup-head"><h3>Scene &amp; materials</h3><span>6 tools</span><p>Tidy outliners, clean materials, lighter scenes, levels and meshes.</p></div>
+        <a class="row" href="products/collectionorganizerpro.html" data-img="assets/img/products/collectionorganizerpro/hero-640.webp" data-cursor="View" style="--accent:#aedd6d"><span class="no">19</span><span class="th"><img src="assets/img/products/collectionorganizerpro/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Collection<wbr>Organizer<wbr>Pro<em>Scene</em></span><span class="tg">A tidy outliner in one click.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/materialcleaner.html" data-img="assets/img/products/materialcleaner/hero-640.webp" data-cursor="View" style="--accent:#47cf79"><span class="no">20</span><span class="th"><img src="assets/img/products/materialcleaner/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Material<wbr>Cleaner<em>Materials</em></span><span class="tg">Messy materials, cleaned in seconds.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/sceneoptimizer.html" data-img="assets/img/products/sceneoptimizer/hero-640.webp" data-cursor="View" style="--accent:#8ae48a"><span class="no">21</span><span class="th"><img src="assets/img/products/sceneoptimizer/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Scene<wbr>Optimizer<em>Scene</em></span><span class="tg">One button. A lighter, faster scene.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/texturerelinker.html" data-img="assets/img/products/texturerelinker/hero-640.webp" data-cursor="View" style="--accent:#7dc953"><span class="no">22</span><span class="th"><img src="assets/img/products/texturerelinker/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Texture<wbr>Relinker<em>Materials</em></span><span class="tg">Missing textures, found and fixed.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/levelforge.html" data-img="assets/img/products/levelforge/hero-640.webp" data-cursor="View" style="--accent:#cdd454"><span class="no">23</span><span class="th"><img src="assets/img/products/levelforge/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Level<wbr>Forge<em>Level design</em></span><span class="tg">Playable, export-ready levels from one seed.</span><span class="v">v0.3.0</span><span class="bl">Blender 4.1–4.5</span><span class="st beta">Beta</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/meshbeastpro.html" data-img="assets/img/products/meshbeastpro/hero-640.webp" data-cursor="View" style="--accent:#a4c025"><span class="no">24</span><span class="th"><img src="assets/img/products/meshbeastpro/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Mesh<wbr>Beast<wbr>Pro<em>Modeling</em></span><span class="tg">Hard-surface and organic modelling in one toolkit.</span><span class="v">v0.2.3</span><span class="bl">Blender 4.1–4.5</span><span class="st beta">Beta</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      </div>
+      <div class="lgroup" id="cat-free" data-group="free">
+        <div class="lgroup-head"><h3>Free utilities</h3><span>3 tools</span><p>Small, focused helpers. Free.</p></div>
+        <a class="row" href="free-utilities.html#fbxnamestripper" data-img="assets/img/products/fbxnamestripper/hero-640.webp" data-cursor="View" style="--accent:#c8d2de"><span class="no">25</span><span class="th"><img src="assets/img/products/fbxnamestripper/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>FBX Name Stripper<em>Pipeline</em></span><span class="tg">Clean FBX animation names for every engine.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.2+</span><span class="st free">Free</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="free-utilities.html#colliderswitch" data-img="assets/img/products/colliderswitch/hero-640.webp" data-cursor="View" style="--accent:#c8d2de"><span class="no">26</span><span class="th"><img src="assets/img/products/colliderswitch/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Colliders Switch<em>Game dev</em></span><span class="tg">Show, hide or toggle every collider in one click.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.2+</span><span class="st free">Free</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="free-utilities.html#autodecimate" data-img="assets/img/products/autodecimate/hero-640.webp" data-cursor="View" style="--accent:#c8d2de"><span class="no">27</span><span class="th"><img src="assets/img/products/autodecimate/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Auto Decimate<em>Optimization</em></span><span class="tg">Decimate rigged characters in one pass.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.2+</span><span class="st free">Free</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      </div>
+      <p class="list-note">Every tool is GPL. Prices and store links appear as each Superhive and Gumroad listing goes live.</p>
+    </div>
+  </section>
+
+  <section class="sheet dark fin" aria-labelledby="fin-title">
+    <canvas class="hx-canvas" data-graph data-interactive data-cursor="Set a key" data-keys='[[0.04, 0.24], [0.24, 0.15], [0.5, 0.27], [0.76, 0.14], [0.96, 0.25]]' aria-hidden="true"></canvas>
+    <div class="fin-info"><div class="container">
+      <span>Questions · bug reports<br>a tool you wish existed</span>
+      <span class="star" aria-hidden="true">◆</span>
+      <span>Store listings<br>coming soon</span>
+    </div></div>
+    <div class="container">
+      <h2 class="fin-title" id="fin-title">Let's set<br>the next<br><span class="k">key.</span></h2>
+      <div class="fin-cta">
+        <a class="fin-mail" href="#products" data-cursor="Browse">Browse all the tools</a>
+        <p>Each tool page has the features, the requirements and a gallery. Store links appear on each page as its listing goes live.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid" style="--foot-cols:4">
+      <div class="foot-brand">
+        <div class="word"><b>blen</b><span>studio</span></div>
+        <p>Blender add-ons for animation, rigging, AI tools and game pipelines.</p>
+      </div>
+      <div class="foot-col"><h2 class="foot-h">Products</h2>
+        <a href="products/animtoolsetpro.html">AnimToolsetPro</a>
+        <a href="products/phototexpro.html">PhotoTexPro</a>
+        <a href="products/animfuse.html">AnimFuse</a>
+        <a href="products/mocraft.html">MoCraft</a>
+        <a href="index.html#products">All tools →</a>
+      </div>
+      <div class="foot-col"><h2 class="foot-h">More</h2>
+        <a href="free-utilities.html">Free utilities</a>
+        <a href="workflow-suite.html">Workflow Suite</a>
+      </div>
+      <div class="foot-col"><h2 class="foot-h">Studio</h2>
+        <a href="about.html">About</a>
+        <a href="about.html#mark">The brand</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© <span data-year>2026</span> BlenStudio. All rights reserved.</div>
+      <div>Made with Blender</div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

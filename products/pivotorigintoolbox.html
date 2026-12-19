@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>(function(d){var h=d.documentElement;h.classList.remove('no-js');try{if(sessionStorage.getItem('bs-intro'))h.classList.add('intro-seen');if(sessionStorage.getItem('bs-wipe')){h.classList.add('wiping');sessionStorage.removeItem('bs-wipe');}}catch(e){}})(document)</script>
+<title>PivotOriginToolbox — Every origin exactly where you need it. | BlenStudio</title>
+<meta name="description" content="The origin toolbox for Blender — bounding-box bottom/center/top, 3D cursor, active object, or any face/vertex in Edit Mode; batch-safe, child-safe, with…">
+<link rel="canonical" href="https://blenstudio.github.io/products/pivotorigintoolbox.html">
+<meta name="theme-color" content="#17181c">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="BlenStudio">
+<meta property="og:title" content="PivotOriginToolbox — Every origin exactly where you need it.">
+<meta property="og:description" content="The origin toolbox for Blender — bounding-box bottom/center/top, 3D cursor, active object, or any face/vertex in Edit Mode; batch-safe, child-safe, with seeded randomize and a viewport pivot helper.">
+<meta property="og:url" content="https://blenstudio.github.io/products/pivotorigintoolbox.html">
+<meta property="og:image" content="https://blenstudio.github.io/assets/img/products/pivotorigintoolbox/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PivotOriginToolbox — Every origin exactly where you need it.">
+<meta name="twitter:description" content="The origin toolbox for Blender — bounding-box bottom/center/top, 3D cursor, active object, or any face/vertex in Edit Mode; batch-safe, child-safe, with seeded randomize and a viewport pivot helper.">
+<meta name="twitter:image" content="https://blenstudio.github.io/assets/img/products/pivotorigintoolbox/og.jpg">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/styles.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://blenstudio.github.io/#org",
+   "name": "BlenStudio",
+   "url": "https://blenstudio.github.io/",
+   "logo": "https://blenstudio.github.io/assets/img/icon-512.png",
+   "description": "BlenStudio makes focused, well-tested Blender add-ons for animators, riggers and game developers: AnimToolsetPro, PhotoTexPro, MoCraft and more.",
+   "founder": {
+    "@type": "Person",
+    "name": "Sudesh Fadkale"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "PivotOriginToolbox",
+   "operatingSystem": "Blender 4.1 – 4.5 (Windows, macOS, Linux)",
+   "applicationCategory": "DesignApplication",
+   "applicationSubCategory": "Blender add-on",
+   "softwareVersion": "1.0.0",
+   "url": "https://blenstudio.github.io/products/pivotorigintoolbox.html",
+   "image": "https://blenstudio.github.io/assets/img/products/pivotorigintoolbox/og.jpg",
+   "description": "The origin toolbox for Blender — bounding-box bottom/center/top, 3D cursor, active object, or any face/vertex in Edit Mode; batch-safe, child-safe, with seeded randomize and a viewport pivot helper.",
+   "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+   "publisher": {
+    "@id": "https://blenstudio.github.io/#org"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://blenstudio.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Products",
+     "item": "https://blenstudio.github.io/#products"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "PivotOriginToolbox",
+     "item": "https://blenstudio.github.io/products/pivotorigintoolbox.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="imm page-product" style="--accent:#c3c4fe">
+<div class="wipe" aria-hidden="true"></div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html" aria-label="BlenStudio home">
+      <svg width="26" height="26" viewBox="0 0 120 120" aria-hidden="true">
+        <line x1="12" y1="60" x2="46" y2="60" stroke="#4FA8FF" stroke-width="8" stroke-linecap="round"/>
+        <line x1="74" y1="60" x2="108" y2="60" stroke="#FF5757" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="12" cy="60" r="10" fill="#4FA8FF"/><circle cx="108" cy="60" r="10" fill="#FF5757"/>
+        <rect x="34" y="34" width="52" height="52" rx="5" transform="rotate(45 60 60)" fill="#F5792A"/>
+      </svg>
+      <span class="word"><b>blen</b><span>studio</span></span>
+    </a>
+    <span class="nav-desc">Animation · Rigging · AI · Pipelines</span>
+    <div class="nav-end">
+      <button class="nav-toggle" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="../index.html#products">Products</a>
+        <a href="../free-utilities.html">Free tools</a>
+        <a href="../about.html">Studio</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="../products/animtoolsetpro.html"><span class="dia" aria-hidden="true"></span>AnimToolsetPro</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="ph" data-hero aria-labelledby="ph-title">
+    <canvas class="hx-canvas ph-canvas" data-graph data-interactive data-under-header data-color="#c3c4fe" data-label-y="0.76" data-cursor="Set a key" data-keys='[[0.03, 0.918], [0.218, 0.939], [0.406, 0.894], [0.594, 0.853], [0.782, 0.87], [0.97, 0.877]]' aria-hidden="true"></canvas>
+    <div class="container ph-grid">
+      <div class="ph-copy">
+        <nav class="crumb2" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html#products">Products</a><span aria-hidden="true">/</span><span aria-current="page">PivotOriginToolbox</span></nav>
+        <div class="ph-eyebrow"><span class="dia" aria-hidden="true"></span>Object <span class="sep">·</span> v1.0.0 <span class="sep">·</span> <span class="st-shipping">Shipping</span></div>
+        <h1 class="ph-title" id="ph-title">Pivot<wbr>Origin<wbr><span>Toolbox</span></h1>
+        <p class="ph-tag">Every origin exactly where you need it.</p>
+        <p class="ph-one">The origin toolbox for Blender — bounding-box bottom/center/top, 3D cursor, active object, or any face/vertex in Edit Mode; batch-safe, child-safe, with seeded randomize and a viewport pivot helper.</p>
+        <div class="ph-ctas">
+          <a class="btn btn-primary" href="#get" data-cursor="Get">Get PivotOriginToolbox <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="#gallery">See it in action</a>
+        </div>
+        <div class="chips"><span class="chip"><b>v1.0.0</b></span><span class="chip">Blender <b>4.1–4.5</b></span><span class="chip"><b>7</b> origin targets</span><span class="chip">Batch &amp; child-safe</span><span class="chip">GPL-2.0+</span></div>
+      </div>
+      <figure class="ph-media"><img src="../assets/img/products/pivotorigintoolbox/hero-1280.webp" srcset="../assets/img/products/pivotorigintoolbox/hero-640.webp 640w, ../assets/img/products/pivotorigintoolbox/hero-1280.webp 1280w, ../assets/img/products/pivotorigintoolbox/hero-1920.webp 1920w" sizes="(max-width:900px) 100vw, 620px" width="1920" height="1080" alt="PivotOriginToolbox cover: Every origin exactly where you need it." draggable="false" fetchpriority="high"></figure>
+    </div>
+  </section>
+
+  <section class="sheet dark pg-gal" id="gallery" aria-labelledby="gal-title">
+    <div class="container sel-head"><h2 id="gal-title">See it in action</h2><span>04 · drag to browse</span></div>
+    <div class="strip" tabindex="0" role="region" aria-label="PivotOriginToolbox gallery, scrolls sideways" data-cursor="Drag">
+      <div class="strip-track">
+        <figure class="pi" style="--r:1.7778"><div class="m"><img src="../assets/img/products/pivotorigintoolbox/feat-01-1280.webp" srcset="../assets/img/products/pivotorigintoolbox/feat-01-640.webp 640w, ../assets/img/products/pivotorigintoolbox/feat-01-1280.webp 1280w" sizes="(max-width:760px) 92vw, 60vw" width="1600" height="900" alt="PivotOriginToolbox feature card: Origin anywhere" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">Origin anywhere</b>Bottom, center, top, cursor, active — <b>or any face or vertex</b> you select in Edit Mode.</figcaption></figure>
+        <figure class="pi" style="--r:1.7778"><div class="m"><img src="../assets/img/products/pivotorigintoolbox/feat-02-1280.webp" srcset="../assets/img/products/pivotorigintoolbox/feat-02-640.webp 640w, ../assets/img/products/pivotorigintoolbox/feat-02-1280.webp 1280w" sizes="(max-width:760px) 92vw, 60vw" width="1600" height="900" alt="PivotOriginToolbox feature card: Batch mode" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">Batch mode</b>Fix origins on <b>every selected object</b> in one go — children kept exactly in place.</figcaption></figure>
+        <figure class="pi" style="--r:1.7778"><div class="m"><img src="../assets/img/products/pivotorigintoolbox/feat-03-1280.webp" srcset="../assets/img/products/pivotorigintoolbox/feat-03-640.webp 640w, ../assets/img/products/pivotorigintoolbox/feat-03-1280.webp 1280w" sizes="(max-width:760px) 92vw, 60vw" width="1600" height="900" alt="PivotOriginToolbox feature card: Randomize pivots" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">Randomize pivots</b><b>Seeded random offsets</b> for natural scattering variety — the same seed reproduces the same layout, always.</figcaption></figure>
+        <figure class="pi" style="--r:1.7778"><div class="m"><img src="../assets/img/products/pivotorigintoolbox/feat-04-1280.webp" srcset="../assets/img/products/pivotorigintoolbox/feat-04-640.webp 640w, ../assets/img/products/pivotorigintoolbox/feat-04-1280.webp 1280w" sizes="(max-width:760px) 92vw, 60vw" width="1600" height="900" alt="PivotOriginToolbox feature card: Visual pivot helper" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">Visual pivot helper</b>On-screen <b>X/Y/Z axes</b> show exactly where every origin sits, live with your selection.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet paper pg-what" aria-labelledby="what-title">
+    <div class="container">
+      <div class="eyebrow">What it does</div>
+      <h2 class="visually-hidden" id="what-title">What PivotOriginToolbox does</h2>
+      <p class="intro-text reveal">Stop the cursor-snap dance. <b>PivotOriginToolbox</b> puts every object origin exactly where you need it, in one click: the <b>bottom, center or top</b> of the bounding box, the <b>3D cursor</b>, the <b>active object</b>, or the exact <b>face or vertex</b> you select in Edit Mode. It runs over your <b>whole selection</b> at once, keeps <b>children pinned in place</b>, protects <b>shared meshes</b> from silent corruption, scatters pivots with <b>repeatable seeded randomness</b> — and draws an on-screen <b>axis helper</b> so you can see every pivot while you work. Geometry never moves; only the origin does.</p>
+      <ol class="frows reveal"><li><span class="n">01</span><div><h3>Origin anywhere</h3><p>Bottom, center, top, cursor, active — or any face or vertex you select in Edit Mode, with an automatic round-trip back to your edit session.</p></div></li><li><span class="n">02</span><div><h3>Batch mode</h3><p>Fix origins on every selected object in one click; children keep their exact world position while the parent's pivot moves.</p></div></li><li><span class="n">03</span><div><h3>Geometry never moves</h3><p>Only the origin does. The math is exact for rotated <b>and</b> scaled objects, and shape keys shift along correctly.</p></div></li><li><span class="n">04</span><div><h3>Randomize pivots</h3><p>Seeded random offsets per axis for natural scattering variety; the same seed reproduces the same layout every time, and any axis set to 0 stays locked.</p></div></li><li><span class="n">05</span><div><h3>Visual pivot helper</h3><p>Colored X/Y/Z axes drawn on every selected origin, with adjustable size, so you always see where pivots sit.</p></div></li><li><span class="n">06</span><div><h3>Multi-user safe</h3><p>Objects sharing mesh data are skipped and reported, never silently corrupted; one checkbox makes single-user copies when you want them included.</p></div></li><li><span class="n">07</span><div><h3>Fully undoable</h3><p>Every origin operation is a standard Blender operator with complete Ctrl+Z support.</p></div></li></ol>
+    </div>
+  </section>
+
+  <section class="sheet dark pg-specs" id="specs" aria-labelledby="specs-title">
+    <div class="container">
+      <div class="sel-head"><h2 id="specs-title">At a glance</h2><span>Spec sheet</span></div>
+      <dl class="spec reveal"><div class="spec-row"><dt>Version</dt><dd><b>1.0.0</b> · Shipping</dd></div><div class="spec-row"><dt>Category</dt><dd>Object</dd></div><div class="spec-row"><dt>Origin targets</dt><dd>Bounding-box <b>bottom</b> / <b>center</b> / <b>top</b> (world space, per object) · 3D cursor · active object's origin</dd></div><div class="spec-row"><dt>Edit-Mode snap</dt><dd><b>Face</b> (active face, or median of selected faces) · <b>Vertex</b> (average of selected verts) · returns to Edit Mode automatically</dd></div><div class="spec-row"><dt>Batch &amp; safety</dt><dd>Whole selection in one click · children keep their world position · multi-user data skipped &amp; reported (or copied single-user) · geometry never moves · fully undoable</dd></div><div class="spec-row"><dt>Randomizer</dt><dd>Per-axis ± range (0 locks the axis) · deterministic per <b>seed + object name</b> — repeatable across sessions and machines</dd></div><div class="spec-row"><dt>Pivot helper</dt><dd>Viewport overlay: X/Y/Z axes on every selected origin · adjustable axis size · follows the live selection · auto-removed on disable</dd></div><div class="spec-row"><dt>Object types</dt><dd>Mesh · curve · surface · text · metaball · lattice (empties, cameras and lights are ignored by design)</dd></div><div class="spec-row"><dt>UI</dt><dd>One panel: 3D Viewport ▸ Sidebar (N) ▸ <b>Pivot Tools</b> · settings saved per scene</dd></div><div class="spec-row"><dt>Compatibility</dt><dd>Blender <b>4.1 – 4.5</b> · Windows / macOS / Linux · no external dependencies</dd></div><div class="spec-row"><dt>License &amp; extras</dt><dd>GPL-2.0-or-later code · PDF handbook + demo .blend included</dd></div></dl>
+    </div>
+  </section>
+
+  <section class="sheet paper pg-incl" aria-label="What's included and compatibility">
+    <div class="container incl-grid reveal"><div><h3>What's included</h3><ul class="ticks"><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>The <b>PivotOriginToolbox</b> add-on (<code>.zip</code>, installs from Preferences ▸ Add-ons; GPL-2.0-or-later, LICENSE inside).</span></li><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>A <b>PDF How-To Handbook</b> — UI tour, per-tool What/How/Tip, recipes (game props, kitbash snap points, scatter fields, parented assemblies), settings reference, troubleshooting.</span></li><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>A <b>demo .blend</b> with props, a parented assembly and a scatter field to try every tool.</span></li><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Free updates for the 1.x series.</span></li></ul></div><div><h3>Compatibility</h3><ul class="ticks"><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Blender 4.1 – 4.5</b> with the same zip.</span></li><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Windows / macOS / Linux.</span></li><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Pure <code>bpy</code>/<code>mathutils</code> math, no external dependencies; the viewport helper uses Blender's own <code>gpu</code> module and loads safely in background/renderfarm sessions. Supported object types: mesh, curve, surface, text, metaball, lattice.</span></li></ul></div></div>
+  </section>
+
+  <section class="sheet dark pg-faq" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sel-head"><h2 id="faq-title">Questions</h2><span>11 answers</span></div>
+      <div class="qas reveal"><details class="qa"><summary><span>Does moving the origin move my geometry?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>Never. The data is shifted in local space and the object is moved by the exact opposite amount — nothing changes in world space, even on rotated and scaled objects (verified to ~1e-4 precision by the automated test suite).</p></div></details><details class="qa"><summary><span>What happens to children of a moved object?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>With <em>Keep Children in Place</em> (on by default) every child keeps its exact world position while the parent's pivot moves. Perfect for re-pivoting vehicle hulls, turret bases and door frames without breaking the assembly.</p></div></details><details class="qa"><summary><span>How does it handle linked (multi-user) meshes?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>Safely: they're skipped and counted in the report, because shifting shared data would move other objects' geometry too. Enable <em>Make Single-User Copy</em> and each processed object gets its own data first.</p></div></details><details class="qa"><summary><span>How do I put the origin on an exact point of the mesh?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>Tab into Edit Mode, select the face or vertex, click <b>Face</b> or <b>Vertex</b>. The origin snaps there and you're returned to Edit Mode automatically.</p></div></details><details class="qa"><summary><span>Is the randomizer really repeatable?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>Yes — each object's offset is derived from the seed <em>and its name</em>, so the same seed always reproduces the same layout, across sessions and machines. Set an axis's range to 0 to lock that axis (Z is locked by default).</p></div></details><details class="qa"><summary><span>What does "Active" mode do?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>It moves every selected object's origin to the <b>active</b> object's origin — the active object itself is never moved; it's the reference.</p></div></details><details class="qa"><summary><span>Which object types are supported?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>Meshes, curves, surfaces, text, metaballs and lattices. Empties, cameras and lights have no data to shift and are ignored by design.</p></div></details><details class="qa"><summary><span>Do shape keys survive an origin move?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>Yes — all shape keys shift together with the mesh, so mixes and animation are unchanged.</p></div></details><details class="qa"><summary><span>Which Blender versions are supported?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>Blender 4.1 through 4.5 with the same zip, on Windows, macOS and Linux.</p></div></details><details class="qa"><summary><span>What's the license?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>GPL, like every Blender add-on. Your purchase funds development, updates and support.</p></div></details><details class="qa"><summary><span>I found a bug / need help.</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>Contact via the marketplace inbox — include your Blender version and, if possible, a small .blend that reproduces it.</p></div></details></div>
+    </div>
+  </section>
+
+  <section class="sheet dark buy" id="get" aria-labelledby="buy-title">
+    <canvas class="hx-canvas" data-graph data-interactive data-color="#c3c4fe" data-cursor="Set a key" data-keys='[[0.03, 0.192], [0.265, 0.121], [0.5, 0.166], [0.735, 0.148], [0.97, 0.139]]' aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="eyebrow"><span class="k">◆</span> Get it</div>
+      <h2 class="buy-title" id="buy-title">Pivot<wbr>Origin<wbr><span>Toolbox</span></h2>
+      <p class="buy-text">For game artists, kitbashers and environment builders on Blender 4.1–4.5. One zip, a PDF handbook and a demo scene.</p>
+      <div class="hero-ctas">
+          <span class="btn btn-primary is-disabled" aria-disabled="true">Coming soon to Superhive</span>
+          <span class="btn btn-ghost is-disabled" aria-disabled="true">Coming soon to Gumroad</span>
+      </div>
+      <div class="note">Store listings are being finalised.</div>
+    </div>
+  </section>
+
+  <section class="sheet paper list-wrap pg-related" aria-labelledby="rel-title">
+    <div class="container">
+      <div class="list-head"><h2 id="rel-title">More in Pipeline &amp; export</h2><span><a href="../index.html#products">All 27 tools →</a></span></div>
+      <div class="lgroup"><a class="row" href="../products/smartbatchexporterpro.html" data-img="../assets/img/products/smartbatchexporterpro/hero-640.webp" data-cursor="View" style="--accent:#90d4fe"><span class="no">01</span><span class="th"><img src="../assets/img/products/smartbatchexporterpro/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Smart<wbr>Batch<wbr>Exporter<wbr>Pro<em>Export</em></span><span class="tg">Hundreds of assets. Six formats. One click.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="../products/oneclickrendermanager.html" data-img="../assets/img/products/oneclickrendermanager/hero-640.webp" data-cursor="View" style="--accent:#6db7fc"><span class="no">02</span><span class="th"><img src="../assets/img/products/oneclickrendermanager/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>One<wbr>Click<wbr>Render<wbr>Manager<em>Render</em></span><span class="tg">Presets, resolutions, cameras - one click.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="../products/assetthumbnailgenerator.html" data-img="../assets/img/products/assetthumbnailgenerator/hero-640.webp" data-cursor="View" style="--accent:#aeccfc"><span class="no">03</span><span class="th"><img src="../assets/img/products/assetthumbnailgenerator/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Asset<wbr>Thumbnail<wbr>Generator<em>Assets</em></span><span class="tg">Perfect asset previews, automatically.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="../products/camerabookmarksystem.html" data-img="../assets/img/products/camerabookmarksystem/hero-640.webp" data-cursor="View" style="--accent:#96acfe"><span class="no">04</span><span class="th"><img src="../assets/img/products/camerabookmarksystem/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Camera<wbr>Bookmark<wbr>System<em>Cameras</em></span><span class="tg">Save the shot. Jump back anytime.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid" style="--foot-cols:4">
+      <div class="foot-brand">
+        <div class="word"><b>blen</b><span>studio</span></div>
+        <p>Blender add-ons for animation, rigging, AI tools and game pipelines.</p>
+      </div>
+      <div class="foot-col"><h2 class="foot-h">Products</h2>
+        <a href="../products/animtoolsetpro.html">AnimToolsetPro</a>
+        <a href="../products/phototexpro.html">PhotoTexPro</a>
+        <a href="../products/animfuse.html">AnimFuse</a>
+        <a href="../products/mocraft.html">MoCraft</a>
+        <a href="../index.html#products">All tools →</a>
+      </div>
+      <div class="foot-col"><h2 class="foot-h">More</h2>
+        <a href="../free-utilities.html">Free utilities</a>
+        <a href="../workflow-suite.html">Workflow Suite</a>
+      </div>
+      <div class="foot-col"><h2 class="foot-h">Studio</h2>
+        <a href="../about.html">About</a>
+        <a href="../about.html#mark">The brand</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© <span data-year>2026</span> BlenStudio. All rights reserved.</div>
+      <div>Made with Blender</div>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

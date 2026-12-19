@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>(function(d){var h=d.documentElement;h.classList.remove('no-js');try{if(sessionStorage.getItem('bs-intro'))h.classList.add('intro-seen');if(sessionStorage.getItem('bs-wipe')){h.classList.add('wiping');sessionStorage.removeItem('bs-wipe');}}catch(e){}})(document)</script>
+<title>AnimFuse — Browse, apply and fuse animation clips inside Blender. | BlenStudio</title>
+<meta name="description" content="AnimFuse (early access) for Blender 4.5: a searchable library for your own Mixamo downloads, CMU mocap and 45 bundled CC0 clips, one-click apply, and a…">
+<link rel="canonical" href="https://blenstudio.github.io/products/animfuse.html">
+<meta name="theme-color" content="#17181c">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="BlenStudio">
+<meta property="og:title" content="AnimFuse — Browse, apply and fuse animation clips inside Blender.">
+<meta property="og:description" content="AnimFuse (early access) for Blender 4.5: a searchable library for your own Mixamo downloads, CMU mocap and 45 bundled CC0 clips, one-click apply, and a Fuse Sequencer that bakes one action.">
+<meta property="og:url" content="https://blenstudio.github.io/products/animfuse.html">
+<meta property="og:image" content="https://blenstudio.github.io/assets/img/products/animfuse/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AnimFuse — Browse, apply and fuse animation clips inside Blender.">
+<meta name="twitter:description" content="AnimFuse (early access) for Blender 4.5: a searchable library for your own Mixamo downloads, CMU mocap and 45 bundled CC0 clips, one-click apply, and a Fuse Sequencer that bakes one action.">
+<meta name="twitter:image" content="https://blenstudio.github.io/assets/img/products/animfuse/og.jpg">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/styles.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://blenstudio.github.io/#org",
+   "name": "BlenStudio",
+   "url": "https://blenstudio.github.io/",
+   "logo": "https://blenstudio.github.io/assets/img/icon-512.png",
+   "description": "BlenStudio makes focused, well-tested Blender add-ons for animators, riggers and game developers: AnimToolsetPro, PhotoTexPro, MoCraft and more.",
+   "founder": {
+    "@type": "Person",
+    "name": "Sudesh Fadkale"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "AnimFuse",
+   "operatingSystem": "Blender 4.5 LTS (Windows, macOS, Linux)",
+   "applicationCategory": "DesignApplication",
+   "applicationSubCategory": "Blender add-on",
+   "softwareVersion": "0.1.0",
+   "url": "https://blenstudio.github.io/products/animfuse.html",
+   "image": "https://blenstudio.github.io/assets/img/products/animfuse/og.jpg",
+   "description": "An in-Blender animation library for the clips you already have — your own Mixamo downloads, the free CMU mocap set and 45 bundled CC0 clips — with one-click apply and a Fuse Sequencer that chains and layers clips into one baked action.",
+   "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+   "publisher": {
+    "@id": "https://blenstudio.github.io/#org"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://blenstudio.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Products",
+     "item": "https://blenstudio.github.io/#products"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AnimFuse",
+     "item": "https://blenstudio.github.io/products/animfuse.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="imm page-product" style="--accent:#fd8c7e">
+<div class="wipe" aria-hidden="true"></div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html" aria-label="BlenStudio home">
+      <svg width="26" height="26" viewBox="0 0 120 120" aria-hidden="true">
+        <line x1="12" y1="60" x2="46" y2="60" stroke="#4FA8FF" stroke-width="8" stroke-linecap="round"/>
+        <line x1="74" y1="60" x2="108" y2="60" stroke="#FF5757" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="12" cy="60" r="10" fill="#4FA8FF"/><circle cx="108" cy="60" r="10" fill="#FF5757"/>
+        <rect x="34" y="34" width="52" height="52" rx="5" transform="rotate(45 60 60)" fill="#F5792A"/>
+      </svg>
+      <span class="word"><b>blen</b><span>studio</span></span>
+    </a>
+    <span class="nav-desc">Animation · Rigging · AI · Pipelines</span>
+    <div class="nav-end">
+      <button class="nav-toggle" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="../index.html#products">Products</a>
+        <a href="../free-utilities.html">Free tools</a>
+        <a href="../about.html">Studio</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="../products/animtoolsetpro.html"><span class="dia" aria-hidden="true"></span>AnimToolsetPro</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="ph" data-hero aria-labelledby="ph-title">
+    <canvas class="hx-canvas ph-canvas" data-graph data-interactive data-under-header data-color="#fd8c7e" data-label-y="0.76" data-cursor="Set a key" data-keys='[[0.03, 0.897], [0.218, 0.85], [0.406, 0.873], [0.594, 0.874], [0.782, 0.849], [0.97, 0.898]]' aria-hidden="true"></canvas>
+    <div class="container ph-grid">
+      <div class="ph-copy">
+        <nav class="crumb2" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html#products">Products</a><span aria-hidden="true">/</span><span aria-current="page">AnimFuse</span></nav>
+        <div class="ph-eyebrow"><span class="dia" aria-hidden="true"></span>Animation <span class="sep">·</span> v0.1.0 <span class="sep">·</span> <span class="st-soon">Coming soon</span></div>
+        <h1 class="ph-title" id="ph-title">Anim<wbr><span>Fuse</span></h1>
+        <p class="ph-tag">Browse, apply and fuse animation clips inside Blender.</p>
+        <p class="ph-one">An in-Blender animation library for the clips you already have — your own Mixamo downloads, the free CMU mocap set and 45 bundled CC0 clips — with one-click apply and a Fuse Sequencer that chains and layers clips into one baked action.</p>
+        <div class="ph-ctas">
+          <a class="btn btn-primary" href="#get" data-cursor="Get">Coming soon <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="#gallery">See it in action</a>
+        </div>
+        <div class="chips"><span class="chip"><b>preview</b></span><span class="chip">Blender <b>4.5 LTS</b></span><span class="chip">Your clips + 45 CC0</span><span class="chip">Root motion</span></div>
+      </div>
+      <figure class="ph-media"><img src="../assets/img/products/animfuse/hero-1280.webp" srcset="../assets/img/products/animfuse/hero-640.webp 640w, ../assets/img/products/animfuse/hero-1280.webp 1280w, ../assets/img/products/animfuse/hero-1920.webp 1920w" sizes="(max-width:900px) 100vw, 620px" width="1920" height="1080" alt="AnimFuse cover: Browse, apply and fuse animation clips inside Blender." draggable="false" fetchpriority="high"></figure>
+    </div>
+  </section>
+
+  <section class="sheet dark pg-gal" id="gallery" aria-labelledby="gal-title">
+    <div class="container sel-head"><h2 id="gal-title">See it in action</h2><span>04 · drag to browse</span></div>
+    <div class="strip" tabindex="0" role="region" aria-label="AnimFuse gallery, scrolls sideways" data-cursor="Drag">
+      <div class="strip-track">
+        <figure class="pi" style="--r:1.7778"><div class="m"><img src="../assets/img/products/animfuse/feat-01-1280.webp" srcset="../assets/img/products/animfuse/feat-01-640.webp 640w, ../assets/img/products/animfuse/feat-01-1280.webp 1280w" sizes="(max-width:760px) 92vw, 60vw" width="1600" height="900" alt="AnimFuse feature card: Searchable clip library" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">Searchable clip library</b>Your own Mixamo downloads, free CMU mocap and <b>45 bundled CC0 clips</b> in one searchable N-panel grid.</figcaption></figure>
+        <figure class="pi" style="--r:1.7778"><div class="m"><img src="../assets/img/products/animfuse/feat-02-1280.webp" srcset="../assets/img/products/animfuse/feat-02-640.webp 640w, ../assets/img/products/animfuse/feat-02-1280.webp 1280w" sizes="(max-width:760px) 92vw, 60vw" width="1600" height="900" alt="AnimFuse feature card: One-click apply" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">One-click apply</b>Click a clip and it lands <b>on the selected rig</b> — bone prefixes and frame rate adapted automatically.</figcaption></figure>
+        <figure class="pi" style="--r:1.7778"><div class="m"><img src="../assets/img/products/animfuse/feat-03-1280.webp" srcset="../assets/img/products/animfuse/feat-03-640.webp 640w, ../assets/img/products/animfuse/feat-03-1280.webp 1280w" sizes="(max-width:760px) 92vw, 60vw" width="1600" height="900" alt="AnimFuse feature card: Fuse Sequencer" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">Fuse Sequencer</b>Chain clips with <b>crossfades and continuous root motion</b>, preview on the NLA, bake to one clean action.</figcaption></figure>
+        <figure class="pi" style="--r:1.7778"><div class="m"><img src="../assets/img/products/animfuse/feat-04-1280.webp" srcset="../assets/img/products/animfuse/feat-04-640.webp 640w, ../assets/img/products/animfuse/feat-04-1280.webp 1280w" sizes="(max-width:760px) 92vw, 60vw" width="1600" height="900" alt="AnimFuse feature card: Body-part layering" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">Body-part layering</b>Legs from a run, arms from a wave: <b>masked layers with per-layer influence</b> on top of the base timeline.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet paper pg-what" aria-labelledby="what-title">
+    <div class="container">
+      <div class="eyebrow">What it does</div>
+      <h2 class="visually-hidden" id="what-title">What AnimFuse does</h2>
+      <p class="intro-text reveal">Your animation clips are scattered across download folders, and every test means import, rename bones, fix the frame rate, repeat. <b>AnimFuse</b> turns them into a <b>searchable library in the 3D Viewport sidebar</b>: thumbnails, keyword search, favorites, and <b>one click puts a clip on the rig you have selected</b> — bone prefixes and frame rate adapted for you. Then the <b>Fuse Sequencer</b> chains clips with <b>crossfades and continuous root motion</b> (no snap-back between traveling clips), layers <b>legs from one clip and arms from another</b>, and <b>bakes it all to one clean action</b>. A 45-clip CC0 starter pack works out of the box; the free CMU mocap library is one click away; your own Mixamo downloads become searchable after one build. <b>Early access:</b> this is version 0.1.0. It works end to end on Blender 4.5 LTS, but it is a first release — see the honest limits in the FAQ.</p>
+      <ol class="frows reveal"><li><span class="n">01</span><div><h3>Searchable clip library</h3><p>A thumbnail grid in the N-panel with live keyword search, category and library filters, favorites and paging. Clips are converted once into a fast cache; your source files are never modified.</p></div></li><li><span class="n">02</span><div><h3>Bring your own Mixamo downloads</h3><p>Point AnimFuse at the folder of FBX files you downloaded with your own Adobe account; filenames are matched to real animation names and tags, "(In Place)" variants recognised. <em>No Mixamo files are included — Adobe's terms don't allow it.</em></p></div></li><li><span class="n">03</span><div><h3>45 CC0 clips included</h3><p>The Quaternius starter pack installs in one click, each clip with its own rig, so it works in an empty scene.</p></div></li><li><span class="n">04</span><div><h3>Free CMU mocap in one click</h3><p>Downloads and indexes the community BVH conversion of the CMU database (2,548 clips, searchable by description). The only network feature, and it respects Blender's <em>Allow Online Access</em> switch.</p></div></li><li><span class="n">05</span><div><h3>One-click apply</h3><p>The clip goes onto the selected rig (or the rig behind a selected mesh): replace the action, add an NLA strip at the cursor, or append after the last one. <code>mixamorig:</code> prefix differences and frame rates are adapted automatically; undo works.</p></div></li><li><span class="n">06</span><div><h3>Fuse Sequencer</h3><p>Chain clips with trims, speed, repeats and crossfades; each clip starts where the last one ended, so the character keeps travelling. Preview live on the NLA, then <b>bake to one action</b>. <em>Clear</em> restores the rig's original action.</p></div></li><li><span class="n">07</span><div><h3>Body-part layering</h3><p>Put a clip on Layer 1 or 2 with an Upper Body, Lower Body, Arms, Head or custom bone mask and an influence slider.</p></div></li><li><span class="n">08</span><div><h3>Game-engine root motion</h3><p><em>Extract to Object</em> keeps clips in place on the hips and keys the travel on the armature object.</p></div></li><li><span class="n">09</span><div><h3>Works with the Asset Browser</h3><p>The library can be registered as a Blender asset library too.</p></div></li></ol>
+    </div>
+  </section>
+
+  <section class="sheet dark pg-req" aria-labelledby="req-title">
+    <div class="container">
+      <div class="req-card reveal">
+        <div class="eyebrow"><span class="k">◆</span> Before you buy</div>
+        <h2 id="req-title">What you install yourself</h2>
+        <ul><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>AnimFuse never ships or redistributes Mixamo files. You download Mixamo clips with your own Adobe account; AnimFuse indexes and converts them locally.</span></li><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>The CMU library download needs Blender's Allow Online Access; everything else works offline.</span></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet dark pg-specs" id="specs" aria-labelledby="specs-title">
+    <div class="container">
+      <div class="sel-head"><h2 id="specs-title">At a glance</h2><span>Spec sheet</span></div>
+      <dl class="spec reveal"><div class="spec-row"><dt>Version</dt><dd><b>0.1.0</b> · Coming soon</dd></div><div class="spec-row"><dt>Category</dt><dd>Animation</dd></div><div class="spec-row"><dt>Library</dt><dd>Your own Mixamo downloads · the free CMU mocap database (2,548 clips) · a bundled CC0 starter pack (45 clips by Quaternius) · your own FBX / BVH / glTF</dd></div><div class="spec-row"><dt>Apply</dt><dd>One click onto the selected armature · automatic bone-prefix adaptation · automatic frame-rate matching</dd></div><div class="spec-row"><dt>Fuse Sequencer</dt><dd>Chain clips with crossfades · continuous root motion · repeat cycles · layer body parts · bake to one clean action</dd></div><div class="spec-row"><dt>Game export</dt><dd>Extract-to-Object root motion</dd></div><div class="spec-row"><dt>Compatibility</dt><dd>Blender <b>4.5 LTS</b> · extension · Windows, macOS, Linux</dd></div><div class="spec-row"><dt>Licence</dt><dd>GPL-3.0-or-later</dd></div></dl>
+    </div>
+  </section>
+
+  <section class="sheet paper pg-incl" aria-label="What's included and compatibility">
+    <div class="container incl-grid reveal"><div><h3>What's included</h3><ul class="ticks"><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>The <b>AnimFuse</b> extension (<code>.zip</code>, GPL-3.0-or-later) with the 45-clip Quaternius CC0 starter pack and a name/tag catalog for matching your own files.</span></li><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>A <b>PDF How-To Handbook</b> — install, quick start, building your library, the Fuse Sequencer, preferences, disk space, troubleshooting.</span></li><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Not included:</b> Mixamo animations (download them yourself with your free Adobe account) and the CMU library (downloaded by the add-on on request, free for any use).</span></li><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Free updates for the 0.x series.</span></li></ul></div><div><h3>Compatibility</h3><ul class="ticks"><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Blender 4.5 LTS</b> (tested on 4.5.2). Installs as a Blender extension (<em>Install from Disk</em>). Other Blender versions are not supported in this release.</span></li><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Clips apply to rigs whose bone names match the clip (Mixamo-style rigs, or the clip's own bundled rig). <b>Retargeting onto Rigify or other skeletons is not included yet.</b></span></li><li><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Pure Python on Blender's own API — nothing to compile. Library builds run in background Blender processes.</span></li></ul></div></div>
+  </section>
+
+  <section class="sheet dark pg-faq" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sel-head"><h2 id="faq-title">Questions</h2><span>10 answers</span></div>
+      <div class="qas reveal"><details class="qa"><summary><span>Does AnimFuse include Mixamo animations?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>No. Adobe's terms do not allow anyone to redistribute Mixamo files. You download the clips you want with your own free Adobe account; AnimFuse indexes and converts them on your machine. The add-on only carries a list of animation names and tags to match your filenames.</p></div></details><details class="qa"><summary><span>What animations do I get out of the box?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>45 clips from the Quaternius Universal Animation Library (CC0), installed with one click, plus a one-click download of the free CMU mocap library (2,548 clips, about 1.1 GB).</p></div></details><details class="qa"><summary><span>Will it work on my rig?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>Clips apply to rigs with matching bone names — a Mixamo-rigged character for Mixamo clips, or the clip's own rig via <em>Add Character</em>. Prefix variants (<code>mixamorig:</code>, <code>mixamorig1:</code>, bare names) are handled. If fewer than half the bones match, AnimFuse asks first. Retargeting onto Rigify or other skeletons is not in this release.</p></div></details><details class="qa"><summary><span>What does "early access" mean here?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>Version 0.1.0 is the first public release. Browsing, applying, fusing and baking all work and pass their automated tests on Blender 4.5, but expect rough edges. Transitions are crossfades, so very different gaits can show some foot sliding at a seam, and there is no foot-lock or motion matching yet. Buy it for what it does today; updates in the 0.x series are free.</p></div></details><details class="qa"><summary><span>Which Blender versions are supported?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>Blender 4.5 LTS. Other versions are not supported in this release.</p></div></details><details class="qa"><summary><span>Does it change my files?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>No. Source files are never modified, applied clips are copies, and the Fuse Sequencer stashes your original action — <em>Clear</em> puts it back.</p></div></details><details class="qa"><summary><span>Can I use the baked animations commercially?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>Your bakes are yours. Mixamo clips are governed by Adobe's terms for your own account, CMU data is free for any use, and the starter pack is CC0.</p></div></details><details class="qa"><summary><span>Does it connect to the internet?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>Only when you click the CMU download, and only if Blender's <em>Allow Online Access</em> is on. Nothing else is sent anywhere.</p></div></details><details class="qa"><summary><span>How much disk space does the library need?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>The starter pack about 20 MB; a full Mixamo collection 0.5–1 GB of converted clips; CMU about 1.1 GB to download, then about 3.3 GB of sources plus 0.5 GB of converted clips (the downloaded archive can be deleted afterwards).</p></div></details><details class="qa"><summary><span>What's the license?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="qa-a"><p>GPL-3.0-or-later, like every Blender extension of this kind. Your purchase funds development, updates and support.</p><p><b>I found a bug / need help.</b> Contact via the marketplace inbox — include your Blender version, OS and, if possible, the clip or a small .blend that shows it.</p></div></details></div>
+    </div>
+  </section>
+
+  <section class="sheet dark buy" id="get" aria-labelledby="buy-title">
+    <canvas class="hx-canvas" data-graph data-interactive data-color="#fd8c7e" data-cursor="Set a key" data-keys='[[0.03, 0.169], [0.265, 0.144], [0.5, 0.143], [0.735, 0.17], [0.97, 0.236]]' aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="eyebrow"><span class="k">◆</span> Coming soon</div>
+      <h2 class="buy-title" id="buy-title">Anim<wbr><span>Fuse</span></h2>
+      <p class="buy-text">Blender 4.5 LTS · GPL-3.0-or-later · early access 0.1. An in-Blender animation library for the clips you already have — your own Mixamo downloads, the free CMU mocap set and 45 bundled CC0 clips — with one-click apply and a Fuse Sequencer that chains and layers clips into one baked action.</p>
+      <div class="hero-ctas">
+          <span class="btn btn-primary is-disabled" aria-disabled="true">Coming soon</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet paper list-wrap pg-related" aria-labelledby="rel-title">
+    <div class="container">
+      <div class="list-head"><h2 id="rel-title">More in Animation</h2><span><a href="../index.html#products">All 27 tools →</a></span></div>
+      <div class="lgroup"><a class="row" href="../products/animtoolsetpro.html" data-img="../assets/img/products/animtoolsetpro/hero-640.webp" data-cursor="View" style="--accent:#f5792a"><span class="no">01</span><span class="th"><img src="../assets/img/products/animtoolsetpro/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Anim<wbr>Toolset<wbr>Pro<em>Animation</em></span><span class="tg">Loop. Polish. Animate faster.</span><span class="v">v2.5.0</span><span class="bl">Blender 4.2–5.x</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="../products/pushtonla.html" data-img="../assets/img/products/pushtonla/hero-640.webp" data-cursor="View" style="--accent:#febd5c"><span class="no">02</span><span class="th"><img src="../assets/img/products/pushtonla/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Push<wbr>To<wbr>NLA<em>Animation</em></span><span class="tg">Every action on its own NLA track. One click.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="../products/animationtoolkitlite.html" data-img="../assets/img/products/animationtoolkitlite/hero-640.webp" data-cursor="View" style="--accent:#d0af07"><span class="no">03</span><span class="th"><img src="../assets/img/products/animationtoolkitlite/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Animation<wbr>Toolkit<wbr>Lite<em>Animation</em></span><span class="tg">Ten one-click fixes for animation busywork.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="../products/clipdoctor.html" data-img="../assets/img/products/clipdoctor/hero-640.webp" data-cursor="View" style="--accent:#ffb2bd"><span class="no">04</span><span class="th"><img src="../assets/img/products/clipdoctor/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Clip<wbr>Doctor<em>Animation QA</em></span><span class="tg">Find and fix what's wrong with a clip — before the engine does.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.2+</span><span class="st new">New</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid" style="--foot-cols:4">
+      <div class="foot-brand">
+        <div class="word"><b>blen</b><span>studio</span></div>
+        <p>Blender add-ons for animation, rigging, AI tools and game pipelines.</p>
+      </div>
+      <div class="foot-col"><h2 class="foot-h">Products</h2>
+        <a href="../products/animtoolsetpro.html">AnimToolsetPro</a>
+        <a href="../products/phototexpro.html">PhotoTexPro</a>
+        <a href="../products/animfuse.html">AnimFuse</a>
+        <a href="../products/mocraft.html">MoCraft</a>
+        <a href="../index.html#products">All tools →</a>
+      </div>
+      <div class="foot-col"><h2 class="foot-h">More</h2>
+        <a href="../free-utilities.html">Free utilities</a>
+        <a href="../workflow-suite.html">Workflow Suite</a>
+      </div>
+      <div class="foot-col"><h2 class="foot-h">Studio</h2>
+        <a href="../about.html">About</a>
+        <a href="../about.html#mark">The brand</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© <span data-year>2026</span> BlenStudio. All rights reserved.</div>
+      <div>Made with Blender</div>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

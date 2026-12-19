@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>(function(d){var h=d.documentElement;h.classList.remove('no-js');try{if(sessionStorage.getItem('bs-intro'))h.classList.add('intro-seen');if(sessionStorage.getItem('bs-wipe')){h.classList.add('wiping');sessionStorage.removeItem('bs-wipe');}}catch(e){}})(document)</script>
+<title>Workflow Suite — 9 Blender workflow tools | BlenStudio</title>
+<meta name="description" content="Nine focused tools that take the busywork out of exporting, rendering, organising and cleaning Blender scenes.">
+<link rel="canonical" href="https://blenstudio.github.io/workflow-suite.html">
+<meta name="theme-color" content="#17181c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BlenStudio">
+<meta property="og:title" content="Workflow Suite — BlenStudio">
+<meta property="og:description" content="Nine focused tools that take the busywork out of exporting, rendering, organising and cleaning Blender scenes.">
+<meta property="og:url" content="https://blenstudio.github.io/workflow-suite.html">
+<meta property="og:image" content="https://blenstudio.github.io/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Workflow Suite — BlenStudio">
+<meta name="twitter:description" content="Nine focused tools that take the busywork out of exporting, rendering, organising and cleaning Blender scenes.">
+<meta name="twitter:image" content="https://blenstudio.github.io/assets/img/og-default.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://blenstudio.github.io/#org",
+   "name": "BlenStudio",
+   "url": "https://blenstudio.github.io/",
+   "logo": "https://blenstudio.github.io/assets/img/icon-512.png",
+   "description": "BlenStudio makes focused, well-tested Blender add-ons for animators, riggers and game developers: AnimToolsetPro, PhotoTexPro, MoCraft and more.",
+   "founder": {
+    "@type": "Person",
+    "name": "Sudesh Fadkale"
+   }
+  },
+  {
+   "@type": "ItemList",
+   "name": "Workflow Suite",
+   "url": "https://blenstudio.github.io/workflow-suite.html",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "SmartBatchExporterPro",
+      "operatingSystem": "Blender 4.1 – 4.5 (Windows, macOS, Linux)",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "Blender add-on",
+      "softwareVersion": "1.0.0",
+      "url": "https://blenstudio.github.io/products/smartbatchexporterpro.html",
+      "description": "The batch exporter for Blender — selected objects, one collection, or the whole scene to FBX, glTF, OBJ, STL, Alembic and USD, with name templates, auto folders and presets.",
+      "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "publisher": {
+       "@id": "https://blenstudio.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "OneClickRenderManager",
+      "operatingSystem": "Blender 4.1 – 4.5 (Windows, macOS, Linux)",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "Blender add-on",
+      "softwareVersion": "1.0.0",
+      "url": "https://blenstudio.github.io/products/oneclickrendermanager.html",
+      "description": "The render manager for Blender — engine switching, 1080p/2K/4K in one click, complete render presets with JSON sharing, and batch rendering of every camera in the scene to auto-named files.",
+      "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "publisher": {
+       "@id": "https://blenstudio.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "AssetThumbnailGenerator",
+      "operatingSystem": "Blender 4.1 – 4.5 (Windows, macOS, Linux)",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "Blender add-on",
+      "softwareVersion": "1.0.0",
+      "url": "https://blenstudio.github.io/products/assetthumbnailgenerator.html",
+      "description": "One-click asset thumbnails for Blender — auto-fitted camera, auto studio lighting, transparent marketplace-ready PNGs for objects, selections and collections, plus direct Asset Browser preview injection.",
+      "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "publisher": {
+       "@id": "https://blenstudio.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "CameraBookmarkSystem",
+      "operatingSystem": "Blender 4.1 – 4.5 (Windows, macOS, Linux)",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "Blender add-on",
+      "softwareVersion": "1.0.0",
+      "url": "https://blenstudio.github.io/products/camerabookmarksystem.html",
+      "description": "Camera bookmarks for Blender — save unlimited shots as full snapshots (position, lens, DOF), jump back in one click, bind them to timeline markers for multi-camera animation, star favorites, preview thumbnails.",
+      "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "publisher": {
+       "@id": "https://blenstudio.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "PivotOriginToolbox",
+      "operatingSystem": "Blender 4.1 – 4.5 (Windows, macOS, Linux)",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "Blender add-on",
+      "softwareVersion": "1.0.0",
+      "url": "https://blenstudio.github.io/products/pivotorigintoolbox.html",
+      "description": "The origin toolbox for Blender — bounding-box bottom/center/top, 3D cursor, active object, or any face/vertex in Edit Mode; batch-safe, child-safe, with seeded randomize and a viewport pivot helper.",
+      "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "publisher": {
+       "@id": "https://blenstudio.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "CollectionOrganizerPro",
+      "operatingSystem": "Blender 4.1 – 4.5 (Windows, macOS, Linux)",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "Blender add-on",
+      "softwareVersion": "1.0.0",
+      "url": "https://blenstudio.github.io/products/collectionorganizerpro.html",
+      "description": "The collection organizer for Blender — sort the whole tree A-Z, delete empty branches, batch-rename, color-tag, re-parent safely and read per-collection object / mesh / poly counts with duplicate names flagged.",
+      "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "publisher": {
+       "@id": "https://blenstudio.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "MaterialCleaner",
+      "operatingSystem": "Blender 4.1 – 4.5 (Windows, macOS, Linux)",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "Blender add-on",
+      "softwareVersion": "1.0.0",
+      "url": "https://blenstudio.github.io/products/materialcleaner.html",
+      "description": "The material janitor for Blender — scan any .blend for unused, duplicate, fake-user and broken materials, then merge, purge, rename and repair with one reviewed click.",
+      "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "publisher": {
+       "@id": "https://blenstudio.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "SceneOptimizer",
+      "operatingSystem": "Blender 4.1 – 4.5 (Windows, macOS, Linux)",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "Blender add-on",
+      "softwareVersion": "1.0.0",
+      "url": "https://blenstudio.github.io/products/sceneoptimizer.html",
+      "description": "The one-click scene cleaner for Blender — purge orphans, merge duplicate materials, remove dead empties, budget your textures and see your real VRAM cost, with a dry-run report before anything changes.",
+      "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "publisher": {
+       "@id": "https://blenstudio.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "TextureRelinker",
+      "operatingSystem": "Blender 4.1 – 4.5 (Windows, macOS, Linux)",
+      "applicationCategory": "DesignApplication",
+      "applicationSubCategory": "Blender add-on",
+      "softwareVersion": "1.0.0",
+      "url": "https://blenstudio.github.io/products/texturerelinker.html",
+      "description": "The missing-texture fixer for Blender — point it at a folder and every broken image path is found and relinked in one click, UDIM and sequence aware, with smart ambiguity handling, duplicate consolidation and blend-relative paths.",
+      "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "publisher": {
+       "@id": "https://blenstudio.github.io/#org"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://blenstudio.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Workflow Suite",
+     "item": "https://blenstudio.github.io/workflow-suite.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="imm page-suite">
+<div class="wipe" aria-hidden="true"></div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="BlenStudio home">
+      <svg width="26" height="26" viewBox="0 0 120 120" aria-hidden="true">
+        <line x1="12" y1="60" x2="46" y2="60" stroke="#4FA8FF" stroke-width="8" stroke-linecap="round"/>
+        <line x1="74" y1="60" x2="108" y2="60" stroke="#FF5757" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="12" cy="60" r="10" fill="#4FA8FF"/><circle cx="108" cy="60" r="10" fill="#FF5757"/>
+        <rect x="34" y="34" width="52" height="52" rx="5" transform="rotate(45 60 60)" fill="#F5792A"/>
+      </svg>
+      <span class="word"><b>blen</b><span>studio</span></span>
+    </a>
+    <span class="nav-desc">Animation · Rigging · AI · Pipelines</span>
+    <div class="nav-end">
+      <button class="nav-toggle" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="index.html#products">Products</a>
+        <a href="free-utilities.html">Free tools</a>
+        <a href="about.html">Studio</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="products/animtoolsetpro.html"><span class="dia" aria-hidden="true"></span>AnimToolsetPro</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="ph ph-plain" data-hero aria-labelledby="ph-title">
+    <canvas class="hx-canvas ph-canvas" data-graph data-interactive data-under-header data-label-y="0.86" data-no-label data-cursor="Set a key" data-keys='[[0.03, 0.9], [0.218, 0.922], [0.406, 0.955], [0.594, 0.938], [0.782, 0.94], [0.97, 0.953]]' aria-hidden="true"></canvas>
+    <div class="container">
+      <nav class="crumb2" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Workflow Suite</span></nav>
+      <div class="ph-eyebrow"><span class="dia" aria-hidden="true"></span>Bundle <span class="sep">·</span> 9 tools <span class="sep">·</span> Blender 4.1 – 4.5</div>
+      <h1 class="ph-title big" id="ph-title">Workflow <span>Suite</span></h1>
+      <p class="ph-tag">Nine focused tools that take the busywork out of exporting, rendering, organising and cleaning Blender scenes.</p>
+      <p class="ph-one">Export, render, thumbnails, collections, materials, scene cleanup, textures, origins and cameras — one consistent set of panels, each with a PDF handbook and a demo file.</p>
+      <div class="ph-ctas"><span class="btn btn-primary is-disabled" aria-disabled="true">Bundle coming soon</span><a class="btn btn-ghost" href="#nine">Meet the nine ↓</a></div>
+    </div>
+  </section>
+
+  <section class="sheet dark pg-gal" id="nine" aria-labelledby="nine-title">
+    <div class="container sel-head"><h2 id="nine-title">The nine tools</h2><span>09 · drag to browse</span></div>
+    <div class="strip" tabindex="0" role="region" aria-label="Workflow Suite tools, scrolls sideways" data-cursor="Drag">
+      <div class="strip-track"><a class="pi" style="--r:1.7778" href="products/smartbatchexporterpro.html" data-cursor="View"><div class="m"><img src="assets/img/products/smartbatchexporterpro/hero-1280.webp" srcset="assets/img/products/smartbatchexporterpro/hero-640.webp 640w, assets/img/products/smartbatchexporterpro/hero-1280.webp 1280w, assets/img/products/smartbatchexporterpro/hero-1920.webp 1920w" sizes="(max-width:760px) 92vw, 40vw" width="1920" height="1080" alt="SmartBatchExporterPro cover" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">SmartBatchExporterPro</b>Hundreds of assets. Six formats. One click.</figcaption></a><a class="pi" style="--r:1.7778" href="products/oneclickrendermanager.html" data-cursor="View"><div class="m"><img src="assets/img/products/oneclickrendermanager/hero-1280.webp" srcset="assets/img/products/oneclickrendermanager/hero-640.webp 640w, assets/img/products/oneclickrendermanager/hero-1280.webp 1280w, assets/img/products/oneclickrendermanager/hero-1920.webp 1920w" sizes="(max-width:760px) 92vw, 40vw" width="1920" height="1080" alt="OneClickRenderManager cover" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">OneClickRenderManager</b>Presets, resolutions, cameras - one click.</figcaption></a><a class="pi" style="--r:1.7778" href="products/assetthumbnailgenerator.html" data-cursor="View"><div class="m"><img src="assets/img/products/assetthumbnailgenerator/hero-1280.webp" srcset="assets/img/products/assetthumbnailgenerator/hero-640.webp 640w, assets/img/products/assetthumbnailgenerator/hero-1280.webp 1280w, assets/img/products/assetthumbnailgenerator/hero-1920.webp 1920w" sizes="(max-width:760px) 92vw, 40vw" width="1920" height="1080" alt="AssetThumbnailGenerator cover" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">AssetThumbnailGenerator</b>Perfect asset previews, automatically.</figcaption></a><a class="pi" style="--r:1.7778" href="products/camerabookmarksystem.html" data-cursor="View"><div class="m"><img src="assets/img/products/camerabookmarksystem/hero-1280.webp" srcset="assets/img/products/camerabookmarksystem/hero-640.webp 640w, assets/img/products/camerabookmarksystem/hero-1280.webp 1280w, assets/img/products/camerabookmarksystem/hero-1920.webp 1920w" sizes="(max-width:760px) 92vw, 40vw" width="1920" height="1080" alt="CameraBookmarkSystem cover" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">CameraBookmarkSystem</b>Save the shot. Jump back anytime.</figcaption></a><a class="pi" style="--r:1.7778" href="products/pivotorigintoolbox.html" data-cursor="View"><div class="m"><img src="assets/img/products/pivotorigintoolbox/hero-1280.webp" srcset="assets/img/products/pivotorigintoolbox/hero-640.webp 640w, assets/img/products/pivotorigintoolbox/hero-1280.webp 1280w, assets/img/products/pivotorigintoolbox/hero-1920.webp 1920w" sizes="(max-width:760px) 92vw, 40vw" width="1920" height="1080" alt="PivotOriginToolbox cover" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">PivotOriginToolbox</b>Every origin exactly where you need it.</figcaption></a><a class="pi" style="--r:1.7778" href="products/collectionorganizerpro.html" data-cursor="View"><div class="m"><img src="assets/img/products/collectionorganizerpro/hero-1280.webp" srcset="assets/img/products/collectionorganizerpro/hero-640.webp 640w, assets/img/products/collectionorganizerpro/hero-1280.webp 1280w, assets/img/products/collectionorganizerpro/hero-1920.webp 1920w" sizes="(max-width:760px) 92vw, 40vw" width="1920" height="1080" alt="CollectionOrganizerPro cover" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">CollectionOrganizerPro</b>A tidy outliner in one click.</figcaption></a><a class="pi" style="--r:1.7778" href="products/materialcleaner.html" data-cursor="View"><div class="m"><img src="assets/img/products/materialcleaner/hero-1280.webp" srcset="assets/img/products/materialcleaner/hero-640.webp 640w, assets/img/products/materialcleaner/hero-1280.webp 1280w, assets/img/products/materialcleaner/hero-1920.webp 1920w" sizes="(max-width:760px) 92vw, 40vw" width="1920" height="1080" alt="MaterialCleaner cover" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">MaterialCleaner</b>Messy materials, cleaned in seconds.</figcaption></a><a class="pi" style="--r:1.7778" href="products/sceneoptimizer.html" data-cursor="View"><div class="m"><img src="assets/img/products/sceneoptimizer/hero-1280.webp" srcset="assets/img/products/sceneoptimizer/hero-640.webp 640w, assets/img/products/sceneoptimizer/hero-1280.webp 1280w, assets/img/products/sceneoptimizer/hero-1920.webp 1920w" sizes="(max-width:760px) 92vw, 40vw" width="1920" height="1080" alt="SceneOptimizer cover" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">SceneOptimizer</b>One button. A lighter, faster scene.</figcaption></a><a class="pi" style="--r:1.7778" href="products/texturerelinker.html" data-cursor="View"><div class="m"><img src="assets/img/products/texturerelinker/hero-1280.webp" srcset="assets/img/products/texturerelinker/hero-640.webp 640w, assets/img/products/texturerelinker/hero-1280.webp 1280w, assets/img/products/texturerelinker/hero-1920.webp 1920w" sizes="(max-width:760px) 92vw, 40vw" width="1920" height="1080" alt="TextureRelinker cover" draggable="false" loading="lazy" decoding="async"></div><figcaption><b class="ct">TextureRelinker</b>Missing textures, found and fixed.</figcaption></a></div>
+    </div>
+  </section>
+
+  <section class="sheet paper pg-what" aria-labelledby="why-title">
+    <div class="container">
+      <div class="eyebrow">Why a suite</div>
+      <h2 class="visually-hidden" id="why-title">Why a suite</h2>
+      <p class="intro-text reveal">Nine focused tools that take the busywork out of the parts of a Blender project nobody enjoys — built to the same conventions, so learning one means you know them all.</p>
+      <ol class="frows reveal">
+        <li><span class="n">01</span><div><h3>One way of working</h3><p>Every tool lives in the 3D Viewport sidebar with the same panel layout, presets and undo behaviour.</p></div></li>
+        <li><span class="n">02</span><div><h3>Documented properly</h3><p>Each tool ships with its own PDF handbook and a demo .blend ready to try.</p></div></li>
+        <li><span class="n">03</span><div><h3>Same Blender range</h3><p>All nine support Blender 4.1 – 4.5 on Windows, macOS and Linux.</p></div></li>
+        <li><span class="n">04</span><div><h3>Use one, or all nine</h3><p>Every tool in the suite has its own page and can be used on its own.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sheet dark list-wrap pg-related" aria-labelledby="list-title">
+    <div class="container">
+      <div class="list-head"><h2 id="list-title">All nine, at a glance</h2><span>9 tools</span></div>
+      <div class="lgroup"><a class="row" href="products/smartbatchexporterpro.html" data-img="assets/img/products/smartbatchexporterpro/hero-640.webp" data-cursor="View" style="--accent:#90d4fe"><span class="no">01</span><span class="th"><img src="assets/img/products/smartbatchexporterpro/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Smart<wbr>Batch<wbr>Exporter<wbr>Pro<em>Export</em></span><span class="tg">Hundreds of assets. Six formats. One click.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/oneclickrendermanager.html" data-img="assets/img/products/oneclickrendermanager/hero-640.webp" data-cursor="View" style="--accent:#6db7fc"><span class="no">02</span><span class="th"><img src="assets/img/products/oneclickrendermanager/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>One<wbr>Click<wbr>Render<wbr>Manager<em>Render</em></span><span class="tg">Presets, resolutions, cameras - one click.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/assetthumbnailgenerator.html" data-img="assets/img/products/assetthumbnailgenerator/hero-640.webp" data-cursor="View" style="--accent:#aeccfc"><span class="no">03</span><span class="th"><img src="assets/img/products/assetthumbnailgenerator/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Asset<wbr>Thumbnail<wbr>Generator<em>Assets</em></span><span class="tg">Perfect asset previews, automatically.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/camerabookmarksystem.html" data-img="assets/img/products/camerabookmarksystem/hero-640.webp" data-cursor="View" style="--accent:#96acfe"><span class="no">04</span><span class="th"><img src="assets/img/products/camerabookmarksystem/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Camera<wbr>Bookmark<wbr>System<em>Cameras</em></span><span class="tg">Save the shot. Jump back anytime.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/pivotorigintoolbox.html" data-img="assets/img/products/pivotorigintoolbox/hero-640.webp" data-cursor="View" style="--accent:#c3c4fe"><span class="no">05</span><span class="th"><img src="assets/img/products/pivotorigintoolbox/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Pivot<wbr>Origin<wbr>Toolbox<em>Object</em></span><span class="tg">Every origin exactly where you need it.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/collectionorganizerpro.html" data-img="assets/img/products/collectionorganizerpro/hero-640.webp" data-cursor="View" style="--accent:#aedd6d"><span class="no">06</span><span class="th"><img src="assets/img/products/collectionorganizerpro/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Collection<wbr>Organizer<wbr>Pro<em>Scene</em></span><span class="tg">A tidy outliner in one click.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/materialcleaner.html" data-img="assets/img/products/materialcleaner/hero-640.webp" data-cursor="View" style="--accent:#47cf79"><span class="no">07</span><span class="th"><img src="assets/img/products/materialcleaner/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Material<wbr>Cleaner<em>Materials</em></span><span class="tg">Messy materials, cleaned in seconds.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/sceneoptimizer.html" data-img="assets/img/products/sceneoptimizer/hero-640.webp" data-cursor="View" style="--accent:#8ae48a"><span class="no">08</span><span class="th"><img src="assets/img/products/sceneoptimizer/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Scene<wbr>Optimizer<em>Scene</em></span><span class="tg">One button. A lighter, faster scene.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="row" href="products/texturerelinker.html" data-img="assets/img/products/texturerelinker/hero-640.webp" data-cursor="View" style="--accent:#7dc953"><span class="no">09</span><span class="th"><img src="assets/img/products/texturerelinker/hero-640.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async"></span><span class="nm"><span class="dot" aria-hidden="true"></span>Texture<wbr>Relinker<em>Materials</em></span><span class="tg">Missing textures, found and fixed.</span><span class="v">v1.0.0</span><span class="bl">Blender 4.1–4.5</span><span class="st shipping">Shipping</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div>
+      <p class="list-note">The bundle has no price yet. It appears here when the store listings go live.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid" style="--foot-cols:4">
+      <div class="foot-brand">
+        <div class="word"><b>blen</b><span>studio</span></div>
+        <p>Blender add-ons for animation, rigging, AI tools and game pipelines.</p>
+      </div>
+      <div class="foot-col"><h2 class="foot-h">Products</h2>
+        <a href="products/animtoolsetpro.html">AnimToolsetPro</a>
+        <a href="products/phototexpro.html">PhotoTexPro</a>
+        <a href="products/animfuse.html">AnimFuse</a>
+        <a href="products/mocraft.html">MoCraft</a>
+        <a href="index.html#products">All tools →</a>
+      </div>
+      <div class="foot-col"><h2 class="foot-h">More</h2>
+        <a href="free-utilities.html">Free utilities</a>
+        <a href="workflow-suite.html">Workflow Suite</a>
+      </div>
+      <div class="foot-col"><h2 class="foot-h">Studio</h2>
+        <a href="about.html">About</a>
+        <a href="about.html#mark">The brand</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© <span data-year>2026</span> BlenStudio. All rights reserved.</div>
+      <div>Made with Blender</div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
